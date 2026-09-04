@@ -841,6 +841,14 @@ impl Gamepad<'_> {
         self.inner.product_id()
     }
 
+    /// The pad's serial number as the input layer reports it, when
+    /// available (azul fork: IOKit's `kIOHIDSerialNumberKey` on macOS;
+    /// `None` on the other backends). Two pads of the same vendor/product
+    /// are told apart by this.
+    pub fn serial(&self) -> Option<&str> {
+        self.inner.serial()
+    }
+
     /// Returns cached gamepad state.
     pub fn state(&self) -> &GamepadState {
         &self.data.state

@@ -1,3 +1,7 @@
+## 0.11.3 (azul fork)
+
+- Added `Gamepad::serial()` (gilrs-core-azul 0.6.9).
+
 Change Log
 ==========
 

@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.84.0"
 name = "gilrs-azul"
-version = "0.11.2"
+version = "0.11.3"
 authors = ["Arvamer <arvamer@gmail.com>"]
 build = "build.rs"
 exclude = ["controller.svg"]
@@ -22,7 +22,7 @@ autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "Game Input Library for Rust (azul fork of gilrs: depends on gilrs-core-azul so the libudev-sys -> libudev-sys-azul dlopen redirect flows through and it cross-compiles to Linux hosts without libudev; otherwise identical to upstream 0.11.2)"
+description = "Game Input Library for Rust (azul fork of gilrs: depends on gilrs-core-azul so the libudev-sys -> libudev-sys-azul dlopen redirect flows through and it cross-compiles to Linux hosts without libudev; plus `Gamepad::serial()`; otherwise identical to upstream 0.11.2)"
 documentation = "https://docs.rs/gilrs-azul/"
 readme = "README.md"
 keywords = [
@@ -77,7 +77,7 @@ path = "examples/gui.rs"
 version = "1.0"
 
 [dependencies.gilrs-core]
-version = "0.6.8"
+version = "0.6.9"
 default-features = false
 package = "gilrs-core-azul"
 
